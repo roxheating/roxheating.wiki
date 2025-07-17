@@ -1,5 +1,5 @@
 <p><strong><em>Hiring a technician makes your job so easy, you won&rsquo;t even realize it most of the time. The technician will come over and work on the task you&rsquo;ve assigned him. You just need to tell him where and what to do, and he&rsquo;ll take care of the how. So, make sure that you hire a good technician to get your work done.</em></strong></p>
-![19-LNX-0617_D_1594_LR-scaled](uploads/64ed6d22f6f029e2898e6f393a4486f2/19-LNX-0617_D_1594_LR-scaled.jpeg)
+
 <p>&nbsp;</p>
 <p>In the summer months, living without air conditioning can literally become very difficult. The heat and such humidity not only impact productivity but can also really hurt one&rsquo;s health. Thanks to partners like All State Cooling<strong>, </strong>however, nobody has to suffer through such hardships as air conditioners are quickly and effectively installed with minimum disruption.</p>
 <p>If one is planning to get an AC unit installed, here are some things that one should expect from the experts who come in &ndash;</p>
