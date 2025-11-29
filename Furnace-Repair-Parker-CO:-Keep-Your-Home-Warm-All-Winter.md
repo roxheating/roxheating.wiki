@@ -10,7 +10,7 @@ Pay attention to the unusual sounds such as grinding or squealing or banging of 
 
 Pilot light flames that are yellow or flickering require immediate action since they are indicators that there are dangers of carbon monoxide. On-off cycling is also a wasteful of power and it puts unnecessary stress on components. The need to inspect the filters or electrical issues are signaled by dusty air or burning smells when the system is running.
 
-[text](https://i0.wp.com/www.roxheating.com/wp-content/uploads/2025/11/Littleton-Dual-Fuel-Systems.png?fit=1024%2C1024)
+![alt](https://i0.wp.com/www.roxheating.com/wp-content/uploads/2025/11/Littleton-Dual-Fuel-Systems.png?fit=1024%2C1024)
 
 **The selection of the Right Repair Company.**
 
