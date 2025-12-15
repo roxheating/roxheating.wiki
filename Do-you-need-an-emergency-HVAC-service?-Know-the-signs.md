@@ -56,4 +56,4 @@ Is there a frequent on-off cycle? If the air conditioner shuts down and turns ba
 
 **Hire A Professional Technician**
 
-If you have witnessed any of the warning signs, please reach out to a [Professional HVAC Technician](https://www.roxheating.com/). To schedule an appointment, please get in touch with us.
+If you have witnessed any of the warning signs, please reach out to a **[Professional HVAC Technician](https://www.roxheating.com/)**. To schedule an appointment, please get in touch with us.
