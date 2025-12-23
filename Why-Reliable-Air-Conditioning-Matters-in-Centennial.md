@@ -31,8 +31,11 @@ Reduced airflow. Uneven cooling. Short cycling. These symptoms are easy to ignor
 Some of the most common issues include:
 
 •	Refrigerant leaks reducing cooling capacity
+
 •	Dirty coils forcing the system to work harder
+
 •	Electrical component wear causing shutdowns
+
 •	Thermostat malfunctions leading to inaccurate readings
 
 Timely service prevents these problems from escalating. Skilled technicians offering emergency air conditioning centennial support can identify the root cause quickly and restore comfort fast.
@@ -46,9 +49,13 @@ Routine maintenance extends system lifespan, improves efficiency, and reduces un
 Professional centennial air conditioning maintenance typically includes:
 
 •	System performance checks
+
 •	Filter replacement
+
 •	Coil cleaning
+
 •	Electrical safety inspections
+
 •	Refrigerant level evaluation
 
 This proactive approach saves money and stress over time.
