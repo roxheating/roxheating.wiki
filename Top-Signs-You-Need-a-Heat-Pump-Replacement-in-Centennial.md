@@ -26,7 +26,7 @@ Upgrading to a heating and cooling system can improve airflow and provide balanc
 
 Most heat pumps have a lifespan of around 10 to 15 years with proper maintenance. Once your heat pump reaches this age range, it may struggle to perform compared to newer heat pump models. Older heat pumps are also more likely to experience failures and reduced reliability.
 
-Replacing a heat pump with a modern [Heat Pump System](https://www.roxheating.com/) can improve energy efficiency, indoor comfort and overall home value. Scheduling a professional heat pump replacement in Centennial CO service before your heat pump fails can save you from emergency repair situations.
+Replacing a heat pump with a modern **[Heat Pump System](https://www.roxheating.com/)** can improve energy efficiency, indoor comfort and overall home value. Scheduling a professional heat pump replacement in Centennial CO service before your heat pump fails can save you from emergency repair situations.
 
 **Strange Noises or Odours**
 
@@ -38,4 +38,4 @@ A professional HVAC technician can inspect your heat pump system. Determine whet
 
 If your heat pump is showing signs of failure, do not wait until it stops working. **[Contact](mailto:office@roxheating.com)** a trusted HVAC professional today to discuss your options for heat pump replacement in Centennial CO, and enjoy improved comfort, efficiency and peace of mind year-round.
 
-Recognising the warning signs of a failing heat pump can help you make an investment before costly problems arise. From rising energy bills to temperatures and constant repairs, replacing your outdated heat pump can improve your home's comfort and efficiency. **[Call Now](tel:720-468-0689)** to schedule a professional inspection and upgrade consultation. A modern HVAC upgrade can provide performance for years to come.
+Recognising the warning signs of a failing heat pump can help you make an investment before costly problems arise. From rising energy bills to temperatures and constant repairs, replacing your outdated heat pump can improve your home's comfort and efficiency. **Call Now: 720-468-0689** to schedule a professional inspection and upgrade consultation. A modern HVAC upgrade can provide performance for years to come.
