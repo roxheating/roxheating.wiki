@@ -34,6 +34,6 @@ If you see water leaking from your air conditioner or if it is making a lot of m
 
 **Call to Action**
 
-Do not wait until your air conditioner breaks down when it is really hot outside. If you notice any problems, you should have someone fix them. If you fix it early, it can work better longer and keep your home cool all summer. **[Call Now](https://github.com/roxheating/roxheating/wiki/720-468-0689)** to keep your system running efficiently.
+Do not wait until your air conditioner breaks down when it is really hot outside. If you notice any problems, you should have someone fix them. If you fix it early, it can work better longer and keep your home cool all summer. **Call Now: 720-468-0689** to keep your system running efficiently.
 
 Your air conditioner is very important for keeping your home cool when it's hot outside. If you notice any problems, you should fix them so you do not have any big problems later. Whether it is airflow, strange noises or high energy bills, you should have someone look at it and fix it so it works well when you need it. **[Contact](mailto:office@roxheating.com)** experienced HVAC technicians for dependable cooling solutions.
