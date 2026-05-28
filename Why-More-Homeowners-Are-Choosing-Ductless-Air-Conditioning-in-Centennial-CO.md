@@ -8,7 +8,7 @@ If you have a home just added a new room, or want to save energy, ductless syste
 
 **Energy Efficiency That Saves Money**
 
-One reason people are switching to ductless systems is that they use less energy. Old heating and cooling systems can waste a lot of energy because of leaks in the ducts. Ductless systems do not have this problem because they blow air right into the rooms that need it.
+One reason people are switching to ductless systems is that they use less energy. Old **[Heating and Cooling Systems](https://www.google.com/search?q=ROX+Heating+%26+Air&ludocid=3081212321897364189&lpsid=CIHM0ogKEKjwkNzI2cbuhgE&source=sh/x/loc/post/m1/1&lsig=AB86z5VYko8Pc4dZOnp3Aeuw8Tqz&shem=rimspwouoe&shndl=-1&kgs=2d129fcd8f4b023d&utm_source=rimspwouoe,sh/x/loc/post/m1/1)** can waste a lot of energy because of leaks in the ducts. Ductless systems do not have this problem because they blow air right into the rooms that need it.
 
 This way of cooling helps reduce wasted energy and lets people control the temperature in parts of the house. Families who want to pay less for utilities are buying ductless air conditioning Centennial CO systems because they are comfortable and save money in the long run.
 
@@ -32,6 +32,6 @@ As more people want to use energy and be more comfortable, more people in Centen
 
 **Call to Action**
 
-If you want to make your home more comfortable and use energy, now is a good time to look into a ductless cooling system. **[Call](https://github.com/roxheating/roxheating/wiki/720-468-0689)** a heating and cooling expert today to learn more about getting a ductless air conditioning Centennial CO that is right for your home and budget.
+If you want to make your home more comfortable and use energy, now is a good time to look into a ductless cooling system. **Call: 720-468-0689** a heating and cooling expert today to learn more about getting a ductless air conditioning Centennial CO that is right for your home and budget.
 
 Ductless air conditioning systems are a choice for people who live in Centennial because they use less energy, are flexible and make people comfortable. From energy bills to being able to control the temperature, these systems are good for homes of all sizes. Getting a system can help you have a more comfortable home and use less energy overall.
