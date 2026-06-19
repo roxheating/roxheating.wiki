@@ -36,4 +36,4 @@ Winter can be hard on your heating system. If you take care of problems before i
 
 Recognising the signs of heat pump trouble can make a big difference in keeping your home warm and using less energy. From noises and uneven heating to high energy bills and weak airflow, these warning signs should not be ignored. If you get heat pump repair in Denver CO, before winter, you can stay comfortable. Don't worry about your heat pump.
 
-Is your heat pump having problems? You should **[Call](tel:720-468-0689)** an HVAC professional today to look at your system and fix any problems. Do not wait until your heat pump breaks down in the winter. Schedule an appointment now and stay comfortable all season.
+Is your heat pump having problems? You should **Call: 7204680689** an HVAC professional today to look at your system and fix any problems. Do not wait until your heat pump breaks down in the winter. Schedule an appointment now and stay comfortable all season.
