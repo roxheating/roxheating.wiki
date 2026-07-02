@@ -1,6 +1,6 @@
 _**Heat pump installation in Castle Pines, CO delivers impressive year-round comfort, efficiency, and cost savings. Expert heat pump installation ensures optimal system performance, lower utility bills, and a smaller carbon footprint.**_
 
-<img width="1396" height="1127" alt="Header" src="https://github.com/user-attachments/assets/8eff3211-12e6-471f-842a-beb90aa6b862" />
+<img width="550" height="444" alt="small" src="https://github.com/user-attachments/assets/b0479e37-2f7b-4017-b0a5-2fad71bef215" />
 
 It might surprise you to learn that the U.S. Environmental Protection Agency estimates that homeowners can save up to 50% on heating costs by switching to high-efficiency heat pumps. That’s not just a small dent in your utility bills — it’s a real game changer, especially in climates like Castle Pines, CO where winters can be challenging and summers are warm. Investing in **[Heat Pump Installation Castle Pines CO](https://www.roxheating.com/service-areas/castle-pines/heat-pump-installation-castle-pines-colorado/)** isn’t just about staying comfortable; it’s about making a smart, long-term decision for your home.
 
