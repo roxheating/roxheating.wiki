@@ -23,7 +23,9 @@ Our team excels at configuring these systems to blend seamlessly with your inter
 Investing in a high-quality system is only the first step; proper setup is what guarantees long-term performance. Opting for a professional team to handle your home ductless AC Centennial CO installation ensures that your equipment operates at peak efficiency from day one. Improper sizing or poor placement can lead to short-cycling, high energy bills, and premature system failure.
 
 •	Maximum Energy Efficiency
+
 •	Quiet and Compact Operation
+
 •	Improved Indoor Air Quality
 
 **Fleet and Services Overview**
@@ -31,11 +33,15 @@ Investing in a high-quality system is only the first step; proper setup is what 
 Our fully equipped service vehicles carry advanced diagnostic tools and genuine replacement parts to handle most issues on the first visit, ensuring fast and dependable service. Whether you need a **[Ductless Mini-Split System](https://www.roxheating.com/)** installed, mini-split AC repairs, or maintenance for your ductless air conditioning, our experienced technicians are ready to help. Beyond zoned cooling, we offer a complete range of home comfort solutions to keep your property operating efficiently year-round.
 
 •	**High-Efficiency Heat Pumps:** Versatile systems that provide both eco-friendly heating and cooling.
+
 •	**Comprehensive AC Repair & Tune-Ups:** Fast repairs and preventative maintenance to extend your system's lifespan.
+
 •	**Forced Air Furnaces:** Reliable heating systems built to handle even the coldest winter temperatures.
+
 •	**Advanced Whole-House Humidifiers:** Effective moisture control for healthier, more comfortable indoor air.
+
 •	**Water Heaters:** Modern water heating solutions that provide dependable hot water whenever you need it.
 
 **Call to Action**
 
-Ready to experience the quiet power of a custom cooling system? [Contact](mailto:office@roxheating.com) our friendly experts today to schedule your consultation and get a free estimate on your new installation. **Call Now:720-468-0689** to share the details of your project and start your journey toward a perfectly chilled home.
+Ready to experience the quiet power of a custom cooling system? **[Contact](mailto:office@roxheating.com)** our friendly experts today to schedule your consultation and get a free estimate on your new installation. **Call Now:720-468-0689** to share the details of your project and start your journey toward a perfectly chilled home.
