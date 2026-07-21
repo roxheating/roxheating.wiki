@@ -1,6 +1,6 @@
 _**Heat pumps provide energy-efficient heating and cooling, lower utility costs, year-round comfort, and long-term reliability. Working with a professional Heat Pump Installation Contractor in Castle Pines, CO ensures proper installation, improved home value, reduced maintenance, and dependable performance for years to come.**_
 
-<img width="1200" height="750" alt="Rooftop-Unit-Repair-Castle-Pines-Picsart-AiImageEnhancer" src="https://github.com/user-attachments/assets/aaa7ce79-e90c-473a-a959-3ad1c4756e7c" />
+<img width="400" height="250" alt="Rooftop-Unit-Repair-Castle-Pines" src="https://github.com/user-attachments/assets/3749eb41-037d-49b4-a967-97158ae882b3" />
 
 As energy costs keep going up and people look for ways to stay comfortable, heat pumps have become very popular in Castle Pines, CO. If you want to make sure your system works well and saves you energy, you should choose a trusted **[Heat Pump Installation Contractor Castle Pines CO](https://www.roxheating.com/service-areas/castle-pines/heat-pump-installation-castle-pines-colorado/)**. This way, you can stay comfortable all year round. Save money on your energy bills.
 
