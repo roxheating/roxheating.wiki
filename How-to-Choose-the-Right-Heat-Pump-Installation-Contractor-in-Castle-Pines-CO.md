@@ -36,4 +36,4 @@ A top heat pump installation contractor in Castle Pines, CO should be clear answ
 
 Choosing the contractor is more than just looking at prices. Experience, knowledge of what equipment they suggest, warranties, how well they do the job and what kind of service they offer should all be considered. Take time to look into professionals and ask for detailed quotes before you decide.
 
-Ready to make your home more comfortable all year? **Call 7204680689** 7204680689 an HVAC professional today to talk about your heat pump needs and get an installation quote.
+Ready to make your home more comfortable all year? **Call 7204680689** an HVAC professional today to talk about your heat pump needs and get an installation quote.
