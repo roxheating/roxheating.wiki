@@ -50,15 +50,15 @@ A local survey found that nearly 40% of Littleton’s homes built before 1980 la
 
 Curious about the process for ductless HVAC installation Littleton CO? Here’s a step-by-step overview:
 
-1.	In-Home Assessment: A professional evaluates your space, insulation, and cooling needs.
+1.	**In-Home Assessment:** A professional evaluates your space, insulation, and cooling needs.
 
-2.	System Sizing: Proper sizing is crucial for both comfort and efficiency.
+2.	**System Sizing:** Proper sizing is crucial for both comfort and efficiency.
 
-3.	Placement Planning: Choose ideal locations for indoor air handlers.
+3.	**Placement Planning:** Choose ideal locations for indoor air handlers.
 
-4.	Installation: Typically takes less than a day. Technicians drill a small hole for the refrigerant line, mount the units, and connect the system.
+4.	**Installation:** Typically takes less than a day. Technicians drill a small hole for the refrigerant line, mount the units, and connect the system.
 
-5.	Testing & Training: After setup, they’ll test the system and show you how to use the remote controls and settings.
+5.	**Testing & Training:** After setup, they’ll test the system and show you how to use the remote controls and settings.
 
 Most households are surprised by the speed and cleanliness of the process — no weeks of demolition or dust.
 
@@ -78,7 +78,7 @@ To keep your system running efficiently, routine maintenance is a breeze:
 
 •	Schedule annual professional checkups
 
-Following these steps ensures your investment lasts 15-20 years or more. Contact office@roxheating.com our team to schedule professional maintenance and keep your ductless AC system running efficiently.
+Following these steps ensures your investment lasts 15-20 years or more. **Contact office@roxheating.com** our team to schedule professional maintenance and keep your ductless AC system running efficiently.
 
 **Environmental Benefits**
 
