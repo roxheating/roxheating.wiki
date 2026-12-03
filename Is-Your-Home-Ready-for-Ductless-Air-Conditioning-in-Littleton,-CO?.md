@@ -14,11 +14,11 @@ Imagine a system that gives you precise temperature control in every room, with 
 
 A typical ductless setup consists of:
 
-One or more indoor air-handling units (mounted high on a wall or ceiling)
+* One or more indoor air-handling units (mounted high on a wall or ceiling)
 
-An outdoor compressor/condenser
+* An outdoor compressor/condenser
 
-A remote control or wall-mounted thermostat for each zone
+* A remote control or wall-mounted thermostat for each zone
 
 The result? Each family member can have their ideal temperature, and you only use energy where it’s needed.
 
