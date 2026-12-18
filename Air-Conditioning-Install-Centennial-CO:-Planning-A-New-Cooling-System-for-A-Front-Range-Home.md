@@ -10,15 +10,15 @@ Whether you are adding air conditioning for the first time or replacing an aging
 
 A new air conditioner is only as good as its installation. Even high-efficiency equipment can underperform if it is the wrong size, poorly matched to the furnace or air handler, or connected to leaky ductwork. Common consequences of poor installation include:
 
-    Rooms that never feel cool enough.
+* Rooms that never feel cool enough.
 
-    Higher energy bills than expected.
+* Higher energy bills than expected.
 
-    Excessive cycling and noise.
+* Excessive cycling and noise.
 
-    Shorter equipment life.
+* Shorter equipment life.
 
-    Warranty complications.
+* Warranty complications.
 
 Investing time in planning and choosing a qualified installer protects both comfort and budget.
 
@@ -70,23 +70,23 @@ Utility rebates, manufacturer promotions and financing can reduce the upfront bu
 
 Knowing what to expect helps the day run smoothly. A typical air conditioning installation in Centennial CO includes:
 
-    **Protecting your home**, with floor coverings and careful access routes.
+* **Protecting your home**, with floor coverings and careful access routes.
 
-    **Removing old equipment**, if replacing an existing system, and disposing of it properly.
+* **Removing old equipment**, if replacing an existing system, and disposing of it properly.
 
-    **Setting the outdoor unit** on a level pad in the planned location.
+* **Setting the outdoor unit** on a level pad in the planned location.
 
-    **Installing or replacing the indoor coil** on the furnace or air handler.
+* **Installing or replacing the indoor coil** on the furnace or air handler.
 
-    **Connecting refrigerant** lines and electrical wiring.
+* **Connecting refrigerant** lines and electrical wiring.
 
-    **Evacuating and charging the system** to the correct refrigerant level.
+* **Evacuating and charging the system** to the correct refrigerant level.
 
-    **Installing** or updating the thermostat.
+* **Installing** or updating the thermostat.
 
-    **Testing operation**, including airflow, temperatures and controls.
+* **Testing operation**, including airflow, temperatures and controls.
 
-    **Walking you through the system**, including filter changes and thermostat use.
+* **Walking you through the system**, including filter changes and thermostat use.
 
 Most straightforward replacements can be completed in a day, while more complex projects involving ductwork or electrical upgrades may take longer.
 
@@ -94,19 +94,19 @@ Most straightforward replacements can be completed in a day, while more complex 
 
 The installer you choose shapes the result as much as the equipment itself. Look for:
 
-    **Local experience** in Centennial and the south Denver metro.
+* **Local experience** in Centennial and the south Denver metro.
 
-    **Free in-home estimates** with written quotes.
+* **Free in-home estimates** with written quotes.
 
-    **Clear explanations** of equipment options and pricing.
+* **Clear explanations** of equipment options and pricing.
 
-    **Strong customer reviews**.
+* **Strong customer reviews**.
 
-    **Guarantee** on workmanship.
+* **Guarantee** on workmanship.
 
-    **Brand partnerships** with established manufacturers.
+* **Brand partnerships** with established manufacturers.
 
-    **Financing options** and rebate guidance.
+* **Financing options** and rebate guidance.
 
 Ask for references or examples of similar installations, and avoid contractors who give a price without visiting your home.
 
@@ -120,15 +120,15 @@ The company describes itself as a Lennox Premier Dealer and Xcel Energy Trade Pa
 
 Once your new system is running, a few habits help it last:
 
-    **Change filters regularly**, especially during smoky or dusty periods.
+* **Change filters regularly**, especially during smoky or dusty periods.
 
-    **Schedule annual maintenance** before the cooling season.
+* **Schedule annual maintenance** before the cooling season.
 
-    **Keep the outdoor unit clear of leaves**, grass clippings and debris.
+* **Keep the outdoor unit clear of leaves**, grass clippings and debris.
 
-    **Use a programmable** or smart thermostat to avoid unnecessary run time.
+* **Use a programmable** or smart thermostat to avoid unnecessary run time.
 
-    **Watch for warning signs**, such as weak airflow, unusual noises or ice on refrigerant lines.
+* **Watch for warning signs**, such as weak airflow, unusual noises or ice on refrigerant lines.
 
 Regular maintenance can help preserve efficiency and may be required to keep certain warranties valid.
 
@@ -136,15 +136,15 @@ Regular maintenance can help preserve efficiency and may be required to keep cer
 
 Homeowners sometimes make choices they later regret. Watch out for:
 
-    **Choosing based on price alone**, without comparing equipment quality and installation practices.
+* **Choosing based on price alone**, without comparing equipment quality and installation practices.
 
-    **Skipping a load calculation** and accepting a system sized by guesswork.
+* **Skipping a load calculation** and accepting a system sized by guesswork.
 
-    **Ignoring ductwork** problems that limit the new system's performance.
+* **Ignoring ductwork** problems that limit the new system's performance.
 
-    **Delaying replacement until the hottest week of summer**, when schedules fill up quickly.
+* **Delaying replacement until the hottest week of summer**, when schedules fill up quickly.
 
-    **Forgetting about rebates**, which may require specific steps before or after installation.
+* **Forgetting about rebates**, which may require specific steps before or after installation.
 
 Planning your air conditioning installation in Centennial CO in spring or early summer gives you more time to compare options and schedule installation at a convenient time. Homeowners who plan ahead with Rox Heating & Air or another trusted local contractor can avoid the rush when the first heat wave arrives.
 
